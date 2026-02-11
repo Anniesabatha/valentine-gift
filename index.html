@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Valentine for Jebrin ❤️</title>
+
+<style>
+body{
+  background:linear-gradient(120deg,#ff9a9e,#fecfef);
+  text-align:center;
+  font-family:Segoe UI, sans-serif;
+  color:white;
+  margin:0;
+  padding-top:80px;
+}
+
+.highlight{
+  color:#d0006f;
+  font-weight:bold;
+}
+
+.typing{
+  width:85%;
+  margin:20px auto;
+  font-size:20px;
+  line-height:30px;
+}
+
+.btns{
+  margin-top:40px;
+  position:relative;
+  height:120px;
+}
+
+button{
+  padding:12px 28px;
+  font-size:20px;
+  border:none;
+  border-radius:8px;
+  margin:10px;
+  cursor:pointer;
+}
+
+#yesBtn{
+  background:#ff4d6d;
+  position:relative;
+}
+
+#noBtn{
+  background:gray;
+}
+</style>
+</head>
+
+<body>
+
+<h1 class="highlight">Happy Valentine’s Day uyire ❤️</h1>
+
+<div class="typing">
+I'm lucky to have you in my life.<br><br>
+Unakaga tha na evlo kastam paturan.<br><br>
+Una epovum na vida matan, neeyum ena vida matanu na namburen.<br><br>
+Nama life nalla paathukanum.<br><br>
+We have many dreams to achieve, and we will do it together.<br><br>
+Unaku na, enaku ne.<br><br>
+Let’s enjoy our life together, chlooo ❤️
+</div>
+
+<h2 class="highlight">Will you be my Valentine? 💘</h2>
+
+<div class="btns">
+  <button id="yesBtn">Yes ❤️</button>
+  <button id="noBtn">No 😜</button>
+</div>
+
+<script>
+let moveCount = 0;
+const yesBtn = document.getElementById("yesBtn");
+
+// Yes button runs away 4 times
+yesBtn.addEventListener("mouseover", function(){
+  if(moveCount < 4){
+    const x = Math.random() * 300;
+    const y = Math.random() * 200;
+    yesBtn.style.position = "absolute";
+    yesBtn.style.left = x + "px";
+    yesBtn.style.top = y + "px";
+    moveCount++;
+  }
+});
+
+// After 4 moves, click opens funny page
+yesBtn.addEventListener("click", function(){
+  if(moveCount >= 4){
+    window.location.href = "funny.html";
+  }
+});
+</script>
+
+</body>
+</html>
